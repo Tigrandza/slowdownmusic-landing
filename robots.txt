@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tigrandza.github.io/slowdownmusic-landing/sitemap.xml

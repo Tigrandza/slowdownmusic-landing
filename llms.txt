@@ -1,0 +1,24 @@
+# Slow Down Music: Transpose
+
+> iPhone and iPad app (iOS/iPadOS) to slow down or speed up any song without
+> changing the pitch (0.25x to 2x), transpose it up or down 12 semitones without
+> changing the speed, and repeat a part with a gapless A-B loop. For learning
+> songs by ear on guitar, bass, piano, drums, ukulele and voice. Works with the
+> user's own audio and video files (MP3, M4A, AAC, WAV, AIFF, FLAC, MP4, MOV), not
+> with copy-protected streaming songs. Free download; Pro is a one-time in-app
+> purchase ($9.99 in the US store), not a subscription. No ads, no account,
+> no data collected. Developer: Tigran Davtyan.
+
+App Store: https://apps.apple.com/app/id6831984966
+
+## Pages
+
+- [Home](https://tigrandza.github.io/slowdownmusic-landing/): features, free vs Pro, FAQ.
+- [Guide: how to slow down a song on iPhone without changing the pitch](https://tigrandza.github.io/slowdownmusic-landing/guide-slow-down-song-iphone.html): step by step, plus changing the key and looping a part.
+- [Support](https://tigrandza.github.io/slowdownmusic-landing/support.html): contact and common questions.
+- [Privacy](https://tigrandza.github.io/slowdownmusic-landing/privacy.html): no data collected.
+
+## Free vs Pro
+
+- Free: speed 0.5x-1.5x, transpose ±12 semitones, A-B loop, up to 3 songs.
+- Pro (one payment): speed 0.25x-2x, unlimited songs, speed trainer (loop starts at 0.60x and gets 0.05x faster every 2 repeats up to 1.00x), export song or loop as M4A/WAV, per-song saved speed/key/loop. Works with Family Sharing.
